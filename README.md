@@ -1,3 +1,5 @@
+![AF Toolkit](header.svg)
+
 # AF Agent Instructions
 
 Reusable engineering, design, quality and permission guidelines.
@@ -27,6 +29,25 @@ unlimited agents. Running third-party software, publishing, sending messages,
 using paid models or changing an existing environment requires authorization.
 No licensed third-party binaries, proprietary assets, account settings, client files or secrets are included. A separate license has not yet been selected.
 
-## Related packs
+## Каталог инструментов · Toolkit catalogue
 
-[AF ecosystem index](https://github.com/fomichovgg-netizen/af-agent-instructions)
+Выберите пакет по задаче. Each pack has an AI-START guide and a downloadable ZIP.
+
+### Сделать проект · Build
+
+- [Design](https://github.com/fomichovgg-netizen/af-design-pack) · Собрать интерфейс, подобрать типографику, проверить макет.
+- [Coding](https://github.com/fomichovgg-netizen/af-coding-pack) · Описать API, покрыть изменения тестами, подготовить выпуск.
+- [3D](https://github.com/fomichovgg-netizen/af-3d-pack) · Провести модель от размеров и UV до материала и света.
+- [Game Studio](https://github.com/fomichovgg-netizen/af-game-studio) · Разделить работу над игрой в Unreal Engine или Unity.
+
+### Настроить рабочее место · Set up
+
+- [Skills](https://github.com/fomichovgg-netizen/af-skills) · Подобрать готовый навык под одну задачу.
+- [Agent Instructions](https://github.com/fomichovgg-netizen/af-agent-instructions) · Задать правила работы и критерии приёмки.
+- [Workflows](https://github.com/fomichovgg-netizen/af-workflows) · Связать навыки и инструменты в повторяемую последовательность.
+- [Local Stack](https://github.com/fomichovgg-netizen/af-local-stack) · Настроить локальные инструменты для ИИ и медиа.
+
+### Автоматизировать · Automate
+
+- [Swarm Orchestrator](https://github.com/fomichovgg-netizen/af-swarm-orchestrator) · Разбить проект на зависимые задачи и ограничить параллельный запуск.
+- [Bot Factory](https://github.com/fomichovgg-netizen/af-bot-factory) · Подготовить спецификацию бота для пользователей, которые сами его подключили.

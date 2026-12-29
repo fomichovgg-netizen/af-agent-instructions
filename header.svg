@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="250" viewBox="0 0 1000 250" role="img" aria-labelledby="title description">
+  <title id="title">AF Toolkit</title>
+  <desc id="description">Three brushed silver sheets fold upward from a graphite surface like the pages of a field guide.</desc>
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox" gradientTransform="rotate(10 .5 .5)">
+      <stop stop-color="#151719"/><stop offset=".58" stop-color="#202225"/><stop offset="1" stop-color="#33363a"/>
+    </linearGradient>
+    <linearGradient id="bottom" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#a8abaf"/><stop offset=".36" stop-color="#51555a"/><stop offset=".8" stop-color="#383c40"/><stop offset="1" stop-color="#787c80"/>
+    </linearGradient>
+    <linearGradient id="middle" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#dfdfe0"/><stop offset=".31" stop-color="#a7aaad"/><stop offset=".6" stop-color="#575c60"/><stop offset="1" stop-color="#a2a4a7"/>
+    </linearGradient>
+    <linearGradient id="top" x1="0" y1="0" x2="1" y2="1" gradientUnits="objectBoundingBox">
+      <stop stop-color="#fcfaf5"/><stop offset=".3" stop-color="#dddedb"/><stop offset=".54" stop-color="#a6aaac"/><stop offset=".79" stop-color="#c5c6c3"/><stop offset="1" stop-color="#e0e0dd"/>
+    </linearGradient>
+    <linearGradient id="face" x1="0" y1="0" x2="1" y2="0" gradientUnits="objectBoundingBox">
+      <stop stop-color="#383b3e"/><stop offset=".65" stop-color="#73787b"/><stop offset="1" stop-color="#414448"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="250" rx="14" fill="url(#background)"/>
+  <g stroke-linejoin="round">
+    <path d="M629 184 783 111 942 147 786 215Z" fill="#121416" opacity=".8"/>
+    <path d="M621 173 779 103 936 135 780 204Z" fill="url(#bottom)" stroke="#85898b"/>
+    <path d="M621 173 780 204 936 135 936 139 780 209 621 177Z" fill="url(#face)"/>
+    <path d="M621 171 770 85Q778 80 789 82L933 110 785 196Z" fill="url(#middle)" stroke="#9c9fa1"/>
+    <path d="M621 171 785 196 933 110 933 113 785 200 621 174Z" fill="url(#face)"/>
+    <path d="M621 169 757 42Q764 35 775 37L908 64 779 185Q775 189 769 188Z" fill="url(#top)" stroke="#d7d8d5"/>
+    <path d="M621 169 769 188Q775 189 779 185L908 64 908 67 779 189Q774 193 768 192L621 173Z" fill="url(#face)"/>
+    <path d="m640 165 119-112q6-6 14-4l112 22" fill="none" stroke="#fff" stroke-opacity=".28"/>
+  </g>
+  <text x="54" y="152" fill="#f3f2ef" font-family="Arial, Helvetica, sans-serif" font-size="80" font-weight="700" letter-spacing="-4">AF Toolkit</text>
+</svg>
