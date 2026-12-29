@@ -37,6 +37,7 @@ No licensed third-party binaries, proprietary assets, account settings, client f
 
 - [Design](https://github.com/fomichovgg-netizen/af-design-pack) · Собрать интерфейс, подобрать типографику, проверить макет.
 - [Coding](https://github.com/fomichovgg-netizen/af-coding-pack) · Описать API, покрыть изменения тестами, подготовить выпуск.
+- [A11y Diff](https://github.com/fomichovgg-netizen/af-a11y-diff) · Найти новые и исчезнувшие замечания в отчётах Pa11y CI.
 - [3D](https://github.com/fomichovgg-netizen/af-3d-pack) · Провести модель от размеров и UV до материала и света.
 - [Game Studio](https://github.com/fomichovgg-netizen/af-game-studio) · Разделить работу над игрой в Unreal Engine или Unity.
 
@@ -51,3 +52,9 @@ No licensed third-party binaries, proprietary assets, account settings, client f
 
 - [Swarm Orchestrator](https://github.com/fomichovgg-netizen/af-swarm-orchestrator) · Разбить проект на зависимые задачи и ограничить параллельный запуск.
 - [Bot Factory](https://github.com/fomichovgg-netizen/af-bot-factory) · Подготовить спецификацию бота для пользователей, которые сами его подключили.
+
+### Версии · Releases
+
+[Design 0.1.0](https://github.com/fomichovgg-netizen/af-design-pack/releases/tag/v0.1.0) · [A11y Diff 0.1.0](https://github.com/fomichovgg-netizen/af-a11y-diff/releases/tag/v0.1.0) · [Game Studio 0.1.0](https://github.com/fomichovgg-netizen/af-game-studio/releases/tag/v0.1.0)
+
+[Swarm Orchestrator 1.0.0](https://github.com/fomichovgg-netizen/af-swarm-orchestrator/releases/tag/v1.0.0) · [Bot Factory 0.1.0](https://github.com/fomichovgg-netizen/af-bot-factory/releases/tag/v0.1.0)
