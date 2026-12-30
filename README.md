@@ -31,15 +31,23 @@ No licensed third-party binaries, proprietary assets, account settings, client f
 
 ## Каталог инструментов · Toolkit catalogue
 
-Выберите пакет по задаче. Each pack has an AI-START guide and a downloadable ZIP.
+Выберите инструмент по задаче. Для паков навыков начните с AI-START.md, для отдельных утилит — с README и полного архива с примерами.
+
+*Choose a pack by task. Start with AI-START.md for skill packs, or the README and complete archive for standalone utilities.*
 
 ### Сделать проект · Build
 
 - [Design](https://github.com/fomichovgg-netizen/af-design-pack) · Собрать интерфейс, подобрать типографику, проверить макет.
 - [Coding](https://github.com/fomichovgg-netizen/af-coding-pack) · Описать API, покрыть изменения тестами, подготовить выпуск.
-- [A11y Diff](https://github.com/fomichovgg-netizen/af-a11y-diff) · Найти новые и исчезнувшие замечания в отчётах Pa11y CI.
 - [3D](https://github.com/fomichovgg-netizen/af-3d-pack) · Провести модель от размеров и UV до материала и света.
 - [Game Studio](https://github.com/fomichovgg-netizen/af-game-studio) · Разделить работу над игрой в Unreal Engine или Unity.
+
+### Проверить · Check
+
+- [A11y Diff](https://github.com/fomichovgg-netizen/af-a11y-diff) · Найти новые и исчезнувшие замечания в отчётах Pa11y CI.
+- [Skill Pack Check](https://github.com/fomichovgg-netizen/af-skill-pack-check) · Проверить SKILL.md, локальные ссылки и манифест.
+- [Token Audit](https://github.com/fomichovgg-netizen/af-token-audit) · Найти несовместимые изменения дизайн-токенов.
+- [glTF Delivery](https://github.com/fomichovgg-netizen/af-gltf-delivery) · Проверить текстуры и буферы в экспортированной 3D-модели.
 
 ### Настроить рабочее место · Set up
 
