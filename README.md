@@ -65,4 +65,4 @@ No licensed third-party binaries, proprietary assets, account settings, client f
 
 [Design 0.1.0](https://github.com/fomichovgg-netizen/af-design-pack/releases/tag/v0.1.0) · [A11y Diff 0.1.0](https://github.com/fomichovgg-netizen/af-a11y-diff/releases/tag/v0.1.0) · [Game Studio 0.1.0](https://github.com/fomichovgg-netizen/af-game-studio/releases/tag/v0.1.0)
 
-[Swarm Orchestrator 1.0.0](https://github.com/fomichovgg-netizen/af-swarm-orchestrator/releases/tag/v1.0.0) · [Bot Factory 0.1.0](https://github.com/fomichovgg-netizen/af-bot-factory/releases/tag/v0.1.0)
+[Swarm Orchestrator 1.0.1](https://github.com/fomichovgg-netizen/af-swarm-orchestrator/releases/tag/v1.0.1) · [Bot Factory 0.1.0](https://github.com/fomichovgg-netizen/af-bot-factory/releases/tag/v0.1.0)
